@@ -3,7 +3,7 @@
 Aplicación web desarrollada en Django para la gestión integral de una fornería, implementando Django Admin con personalizaciones avanzadas y sistema de roles.
 
 **Institución:** INACAP  
-**Asignatura:** Desarrollo de Aplicaciones Web  
+**Asignatura:** Back-End  
 **Tecnologías:** Django, MySQL, Python
 
 ---
@@ -449,16 +449,16 @@ El diagrama Entidad-Relación incluye:
 ## Contacto
 
 **Institución:** INACAP  
-**Asignatura:** Desarrollo de Aplicaciones Web  
+**Asignatura:** Back-End  
 **Tecnologías:** Django, MySQL, Python
 
 ---
 
 ## Licencia
 
-Proyecto académico - INACAP
+Evaluación II - INACAP
 
 ---
 
-**Última actualización:** Octubre 2024
+**Última actualización:** Octubre 2025
 
