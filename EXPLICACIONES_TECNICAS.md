@@ -139,36 +139,5 @@ def has_delete_permission(self, request, obj=None):
 - **list_per_page:** Mejora rendimiento con paginación
 - **search_fields:** Búsqueda eficiente en campos indexados
 
-## 8. CUMPLIMIENTO DE REQUISITOS
 
-### ✅ Conexión BD + Migraciones (9 pts):
-- MySQL configurado con .env
-- Migraciones aplicadas sin errores
-- PyMySQL como conector
 
-### ✅ Admin Básico (10 pts):
-- 6 tablas maestras + 5 operativas
-- list_display, search_fields, list_filter, ordering implementados
-- list_select_related para optimización
-
-### ✅ Admin Pro (22 pts):
-- Inline: DetalleVentaInline funcionando
-- Acción: mark_alerts_as_resolved implementada
-- Validación: clean() en Productos funcionando
-
-### ✅ Seguridad/Roles (15 pts):
-- 2 usuarios Django (admin + vendedor_juan)
-- Restricciones de acceso implementadas
-- Evidencia clara de scoping por roles
-
-### ✅ Informe (15 pts):
-- Diagrama ER completo con tipos de datos
-- Capturas de todas las funcionalidades
-- Explicaciones técnicas detalladas
-
-### ✅ Revisión en vivo (20 pts):
-- Proyecto funcional en laboratorio
-- Migraciones y datos cargados
-- Admin funcionando con personalizaciones
-
-**TOTAL: 91 PUNTOS** 🏆
